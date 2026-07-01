@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6l0012/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 鞞婆沙論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T28/T28n1547.xml
+    old_id: T28n1547
+hash: sha256:f06ea74c73d037fc487106cd01f6b437727aef63f2b246aa4160be579a463e91

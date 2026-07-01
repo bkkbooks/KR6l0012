@@ -1,0 +1,644 @@
+canonical_identifier: bkk:krp/KR6l0012/T/v1
+canonical_location: https://kanripo.org/bkk/KR6l0012/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 鞞婆沙論
+  identifiers:
+    krp: KR6l0012
+    cbeta: T28n1547
+    cbeta_old_id: T28n1547
+    authorityid: CA0000308
+    json_key: T1547
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T28/T28n1547.xml
+    old_id: T28n1547
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6l0012_000-T.yaml, hash: 'sha256:f06ea74c73d037fc487106cd01f6b437727aef63f2b246aa4160be579a463e91'}
+  - {seq: 1, filename: KR6l0012_001-T.yaml, hash: 'sha256:f07e3aad4bd2371337c668d1f52ee4cbfa608729274f10eda180d7a37668c750'}
+  - {seq: 2, filename: KR6l0012_002-T.yaml, hash: 'sha256:997822481c993449141252a00766be6f1904b3ac180392d09c587e7caf1cc8ed'}
+  - {seq: 3, filename: KR6l0012_003-T.yaml, hash: 'sha256:63d1f704bda199c4d5d24ad96553e8e90c6970030ca1b798578ebdf8758db917'}
+  - {seq: 4, filename: KR6l0012_004-T.yaml, hash: 'sha256:8a012812670ae58227901078106a2deb49d628accc033712e028ee460436d2dc'}
+  - {seq: 5, filename: KR6l0012_005-T.yaml, hash: 'sha256:a142b85611fa93e59e338086e43154d005461034a2f487af5622862c35a06900'}
+  - {seq: 6, filename: KR6l0012_006-T.yaml, hash: 'sha256:6b7a81b14f1c7ce866152e36345ba78d4c48f7b927154b71b46447e67fdfddae'}
+  - {seq: 7, filename: KR6l0012_007-T.yaml, hash: 'sha256:0d739c813a8965baaaa1b2b594523c1216b1ad1a55e2227c315b5d27ad55538a'}
+  - {seq: 8, filename: KR6l0012_008-T.yaml, hash: 'sha256:35bad4902fe02280cb73f277cc434228ba9ecc3461ee7e76eeff2a4493d333cf'}
+  - {seq: 9, filename: KR6l0012_009-T.yaml, hash: 'sha256:815dfb9e83391ec4ffa1d22a4c848a0e3d38c518962fe18c2be89de62694f2f6'}
+  - {seq: 10, filename: KR6l0012_010-T.yaml, hash: 'sha256:4f40504c8ab895ea5807ed770f7f8341526b2e35ff7556ea966d1333d049545a'}
+  - {seq: 11, filename: KR6l0012_011-T.yaml, hash: 'sha256:77d2c7f835ee49880296ea9fee9e006293d00293bfc6467cb59567d9dc8ec1a7'}
+  - {seq: 12, filename: KR6l0012_012-T.yaml, hash: 'sha256:274ff07f6182d892adbf2f68cb6c7874ab36d969d8d3207e82ce52877b0ac66e'}
+  - {seq: 13, filename: KR6l0012_013-T.yaml, hash: 'sha256:f42674163c8067755720fa34768043e6cdf70199854863895724396c5a746b7c'}
+  - {seq: 14, filename: KR6l0012_014-T.yaml, hash: 'sha256:038348eefcd1f8e683a93976f6a79b7365e1d40e2c94c7ab0be0ba870911becc'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6l0012_000-T.markers.yaml, hash: 'sha256:bed01cdc9b31a32a22efdd0eb3338fc13577a5a5344e71cee205ab4e749d2966'}
+  - {seq: 1, role: markers, filename: assets/KR6l0012_001-T.markers.yaml, hash: 'sha256:cd9610c245b3f66d8bcaf47038526cfea5f8b3907c621472e4e249a83746a0b0'}
+  - {seq: 2, role: markers, filename: assets/KR6l0012_002-T.markers.yaml, hash: 'sha256:7c1c1ab26450d18368dedc15d57ec083cf0f4cbd3af7e39b6d644dc2645cf6a5'}
+  - {seq: 3, role: markers, filename: assets/KR6l0012_003-T.markers.yaml, hash: 'sha256:2350cba876a544c814d22d5b97e83627f9e1345adecfc50d992416a00f4736ed'}
+  - {seq: 4, role: markers, filename: assets/KR6l0012_004-T.markers.yaml, hash: 'sha256:0161d98e387d0dd3f520b63ece8d0d4d6187215e3f9ebc1bcd0db04566ece723'}
+  - {seq: 5, role: markers, filename: assets/KR6l0012_005-T.markers.yaml, hash: 'sha256:a06498d96185974db4f5c712f1ee2663dfe94d0d2aa24117873c9e21309cfd96'}
+  - {seq: 6, role: markers, filename: assets/KR6l0012_006-T.markers.yaml, hash: 'sha256:574e12f57cb16d9bb63b7df19b9390d99718517d4939a273cdb8e3046248c745'}
+  - {seq: 7, role: markers, filename: assets/KR6l0012_007-T.markers.yaml, hash: 'sha256:71f3dd518313b06d52a69b5196dbb92ae9f7a67aa13c80f06b8e4ad94da33b21'}
+  - {seq: 8, role: markers, filename: assets/KR6l0012_008-T.markers.yaml, hash: 'sha256:8d657cf1ba62f442c6c8ff15b459a5cdacc892fea65d2abbca08fb8e540a761d'}
+  - {seq: 9, role: markers, filename: assets/KR6l0012_009-T.markers.yaml, hash: 'sha256:82a096497d697eceae470d6f367919552313a0ac9557d12d7fd00ee603526658'}
+  - {seq: 10, role: markers, filename: assets/KR6l0012_010-T.markers.yaml, hash: 'sha256:7e4772558c40113bd498b60d30ff172da32daa2b95f3691d8212df8bef84fec6'}
+  - {seq: 11, role: markers, filename: assets/KR6l0012_011-T.markers.yaml, hash: 'sha256:609654c250487040e98f6a4a8f21c3c910ce4dcb6f9b1269fff02dee52917c3c'}
+  - {seq: 12, role: markers, filename: assets/KR6l0012_012-T.markers.yaml, hash: 'sha256:6d442e0eb7805eff4730ceb4a827f343f4b5d343f29505d1eafdacb746adb52a'}
+  - {seq: 13, role: markers, filename: assets/KR6l0012_013-T.markers.yaml, hash: 'sha256:a44b6abc21df073f4f79b66c420264bd0cb31be187cb50f1324dc9345ef237dd'}
+  - {seq: 14, role: markers, filename: assets/KR6l0012_014-T.markers.yaml, hash: 'sha256:bc447de7a12d7a896d14c7d81d5c56259db85fad2a0d345ba28ece95383c71ed'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6l0012_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 9389
+  label: 鞞婆沙論卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6l0012_T_001-mulu-1
+    span:
+    - body
+    - 179
+    - 179
+  label: 說阿毘曇八揵度
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6l0012_T_001-mulu-2
+    span:
+    - body
+    - 4975
+    - 4975
+  label: 1 三結處
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0012_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 10928
+  label: 鞞婆沙論卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0012_T_002-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 2 三不善根處
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0012_T_002-mulu-2
+    span:
+    - body
+    - 3337
+    - 3337
+  label: 3 三有漏處
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0012_T_002-mulu-3
+    span:
+    - body
+    - 8303
+    - 8303
+  label: 4 四流處
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0012_T_002-mulu-4
+    span:
+    - body
+    - 9162
+    - 9162
+  label: 5 四受處
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0012_T_002-mulu-5
+    span:
+    - body
+    - 10204
+    - 10204
+  label: 6 四縛受處
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6l0012_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 12409
+  label: 鞞婆沙論卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6l0012_T_003-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 7 五蓋處
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6l0012_T_003-mulu-2
+    span:
+    - body
+    - 2644
+    - 2644
+  label: 8 五結處
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6l0012_T_003-mulu-3
+    span:
+    - body
+    - 3147
+    - 3147
+  label: 9 五下結處
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6l0012_T_003-mulu-4
+    span:
+    - body
+    - 4403
+    - 4403
+  label: 10 五上結處
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6l0012_T_003-mulu-5
+    span:
+    - body
+    - 6035
+    - 6035
+  label: 11 五見處
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6l0012_T_003-mulu-6
+    span:
+    - body
+    - 7947
+    - 7947
+  label: 12 六身愛處
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6l0012_T_003-mulu-7
+    span:
+    - body
+    - 8476
+    - 8476
+  label: 13 七使處
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6l0012_T_003-mulu-8
+    span:
+    - body
+    - 9498
+    - 9498
+  label: 14 九結處
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6l0012_T_003-mulu-9
+    span:
+    - body
+    - 12036
+    - 12036
+  label: 15 九十八使處
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6l0012_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 12708
+  label: 鞞婆沙論卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6l0012_T_004-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 解十門大章
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6l0012_T_004-mulu-2
+    span:
+    - body
+    - 185
+    - 185
+  label: 16 二十二根處
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6l0012_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 9080
+  label: 鞞婆沙論卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6l0012_T_005-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 17 十八界處
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6l0012_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 10795
+  label: 鞞婆沙論卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6l0012_T_006-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 18 十二入處
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6l0012_T_006-mulu-2
+    span:
+    - body
+    - 5006
+    - 5006
+  label: 19 五陰處
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6l0012_T_006-mulu-3
+    span:
+    - body
+    - 7561
+    - 7561
+  label: 20 五盛陰處
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6l0012_T_006-mulu-4
+    span:
+    - body
+    - 8751
+    - 8751
+  label: 21 六界處
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0012_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 12296
+  label: 鞞婆沙論卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0012_T_007-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 22 色無色法處
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0012_T_007-mulu-2
+    span:
+    - body
+    - 701
+    - 701
+  label: 23 可見不可見法處
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0012_T_007-mulu-3
+    span:
+    - body
+    - 1164
+    - 1164
+  label: 24 有對無對處
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0012_T_007-mulu-4
+    span:
+    - body
+    - 1962
+    - 1962
+  label: 25 有漏無漏處
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0012_T_007-mulu-5
+    span:
+    - body
+    - 3530
+    - 3530
+  label: 26 有為無為法處
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0012_T_007-mulu-6
+    span:
+    - body
+    - 3956
+    - 3956
+  label: 27 三世處
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0012_T_007-mulu-7
+    span:
+    - body
+    - 6908
+    - 6908
+  label: 28 善不善無記處
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0012_T_007-mulu-8
+    span:
+    - body
+    - 9985
+    - 9985
+  label: 29 欲界色界無色界繫法處
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0012_T_007-mulu-9
+    span:
+    - body
+    - 10457
+    - 10457
+  label: 30 學無學非學非無學法處
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0012_T_007-mulu-10
+    span:
+    - body
+    - 10990
+    - 10990
+  label: 31 見斷思惟斷不斷法處
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6l0012_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 8940
+  label: 鞞婆沙論卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6l0012_T_008-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 32 四聖諦處
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6l0012_T_008-mulu-2
+    span:
+    - body
+    - 19
+    - 19
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6l0012_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 9730
+  label: 鞞婆沙論卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6l0012_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 11312
+  label: 鞞婆沙論卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6l0012_T_010-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 33 四禪處
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6l0012_T_011-juan-start
+    span:
+    - body
+    - 0
+    - 13543
+  label: 鞞婆沙論卷第十一
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6l0012_T_011-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 34 四等處
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6l0012_T_012-juan-start
+    span:
+    - body
+    - 0
+    - 12333
+  label: 鞞婆沙論卷第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6l0012_T_012-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 35 四無色處
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6l0012_T_012-mulu-2
+    span:
+    - body
+    - 4217
+    - 4217
+  label: 36 八解脫處
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6l0012_T_012-mulu-3
+    span:
+    - body
+    - 9033
+    - 9033
+  label: 37 八除入處
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6l0012_T_012-mulu-4
+    span:
+    - body
+    - 11210
+    - 11210
+  label: 38 十一切入處
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6l0012_T_013-juan-start
+    span:
+    - body
+    - 0
+    - 10104
+  label: 鞞婆沙論卷第十三
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6l0012_T_013-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 39 八智處
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6l0012_T_013-mulu-2
+    span:
+    - body
+    - 4177
+    - 4177
+  label: 40 三三昧處
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6l0012_T_014-juan-start
+    span:
+    - body
+    - 0
+    - 10063
+  label: 鞞婆沙論卷第十四
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6l0012_T_014-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 41 中陰處
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6l0012_T_014-mulu-2
+    span:
+    - body
+    - 7722
+    - 7722
+  label: 42 四生處
+  type: mulu
+  level: 1
+hash: sha256:a6ab69f52d61490bc3c591692c29e9906f944d59f24234020b08401e423aabb5
